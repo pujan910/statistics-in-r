@@ -1,8 +1,12 @@
 # Statistics in R
 
+📅 **Fall 2023 – Spring 2024** (class projects) · scripts rewritten in **December 2026**
+
 Three short studies that use statistics to answer a plain question. Each folder has one script that prints the tests and draws the chart.
 
 ## 1. What makes a cereal's rating go up or down?
+
+*Spring 2024*
 
 ![Effect of each nutrient](cereal-ratings/effects.png)
 
@@ -13,6 +17,8 @@ Fiber raises the rating most, and sugar lowers it most. Nine nutrition facts exp
 *Methods: multiple regression, backward selection (BIC), VIF, Shapiro-Wilk.* · [script](cereal-ratings/analysis.R)
 
 ## 2. Do reviews explain video game sales?
+
+*Fall 2023*
 
 ![Critic and user scores](video-games/scores.png)
 
@@ -25,6 +31,8 @@ In a sample of 600 games:
 *Methods: chi-squared, t-test, ANOVA, Kruskal-Wallis, Tukey, regression.* · [script](video-games/analysis.R)
 
 ## 3. Which habits go with obesity?
+
+*Spring 2024*
 
 ![Obesity by family history and diet](obesity/obesity.png)
 
